@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>marsatouch privacy policy</title>
+<meta name="description" content="Privacy policy for marsatouch, a personal app that calls the Pinterest API for security testing under Pinterest's bug bounty program.">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #f4efec;
+    color: #251f21;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 40px 24px 56px;
+    min-height: 100vh;
+  }
+  @media (min-width: 720px) {
+    main { margin: 32px auto; min-height: 0; padding: 56px 64px 64px; border-radius: 24px; box-shadow: 0 1px 2px rgba(37,31,33,.06), 0 12px 32px rgba(37,31,33,.06); }
+  }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .updated { margin: 0 0 28px; color: #585254; font-size: 15px; }
+  h2 { font-size: 20px; margin: 36px 0 10px; letter-spacing: -0.01em; }
+  p, ul { margin: 0 0 14px; }
+  ul { padding-left: 22px; }
+  li { margin: 0 0 8px; }
+  a { color: #3f7f70; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #eae9ea; color: #585254; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy for marsatouch</h1>
+  <p class="updated">Last updated 25 Dec 2026</p>
+
+  <p>marsatouch is a personal application that calls the Pinterest API for security testing under Pinterest's bug bounty program. This page says what it does with data.</p>
+
+  <h2>The app</h2>
+  <p>marsatouch is a private tool run by Eng. Abdelrahman Abu Arab. It connects to the Pinterest API with credentials for Pinterest accounts the operator controls, and uses those calls to look for security issues and to report what it finds to Pinterest. It is not a public service.</p>
+
+  <h2>What it handles</h2>
+  <ul>
+    <li>Pinterest account details for the accounts the operator signs in to: account ID, username, and the content the API returns for those accounts, such as boards, pins and profile details.</li>
+    <li>Access tokens for those accounts, kept on the operator's own device.</li>
+    <li>Technical request and response logs, used to reproduce and report findings.</li>
+  </ul>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>It does not collect data from other people's Pinterest accounts.</li>
+    <li>It does not sell, rent or share data with third parties. Findings go only to Pinterest, through its bug bounty program.</li>
+    <li>It does not use data for advertising or profiling.</li>
+    <li>It has no users other than the operator, and no sign-up.</li>
+  </ul>
+
+  <h2>How long it is kept</h2>
+  <ul>
+    <li>Access tokens are deleted when testing on an account ends or when access to it is revoked.</li>
+    <li>Request logs and test notes are deleted once a finding has been reported and no longer needs reproducing.</li>
+    <li>Nothing is kept indefinitely by default.</li>
+  </ul>
+
+  <h2>Security</h2>
+  <p>Tokens are held on the operator's own device. They are not published, and they are not sent to anyone outside Pinterest's API.</p>
+
+  <h2>Contact</h2>
+  <p>Email <a href="mailto:mitsyarab@gmail.com">mitsyarab@gmail.com</a>, or message <a href="https://t.me/Mitsycode">t.me/Mitsycode</a> on Telegram. Questions about this policy, and requests to delete data, can go to either.</p>
+
+  <footer>Policy written 25 Dec 2026. Pinterest's own privacy policy covers the Pinterest accounts themselves.</footer>
+</main>
+</body>
+</html>
